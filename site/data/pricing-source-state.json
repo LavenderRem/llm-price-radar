@@ -1,28 +1,28 @@
 {
-  "checkedAt": "2026-10-13T09:27:26.799Z",
+  "checkedAt": "2026-12-19T05:59:32.214Z",
   "pageSources": {
-    "https://developers.openai.com/api/docs/pricing": "a82a6a2d515397bccb21d70f32b50a05bf5e9862437dabdc46044bd227e8fb37",
-    "https://platform.claude.com/docs/en/about-claude/pricing": "68343d60c3b09bcba8a4a46d72d84bd840a941c2018e2996984053f8659bf2b5",
-    "https://ai.google.dev/gemini-api/docs/pricing": "deb138eed283b3a0b92d38c39614f3330a9ba34442fc4dff124e3c59f45f6f24",
-    "https://api-docs.deepseek.com/quick_start/pricing": "210f102275ccf1a6542f08a3bc9e4b4c7c83278cb74b35217bffa112df6363b2",
-    "https://help.aliyun.com/zh/model-studio/model-pricing": "67db6338b4c62199d8808ac6a1dd5aada61571674dea296b1fbad535f28dd706"
+    "https://developers.openai.com/api/docs/pricing": "0895cb98e2586fa7d11c944c4df7708829829eedf97dc8bc07a61cd2a7f23444",
+    "https://platform.claude.com/docs/en/about-claude/pricing": "9934eefb18832b64c64e34911c604b8be92def3b55b9fe0583547cdd639fd110",
+    "https://ai.google.dev/gemini-api/docs/pricing": "c0866e9257fed36f8dbc1bfbaaefbd4a81c46d0194304b92fe1843b653d5dde8",
+    "https://api-docs.deepseek.com/quick_start/pricing": "6e125bc1b2492bb43c6b0457339500964e2023c845b162962ebf1f3cd6b201f3",
+    "https://help.aliyun.com/zh/model-studio/model-pricing": "b6b3018a4db61d49da6b73a55fca4c8ddededd5036fe775a1dcf2d3b3f1f32e2"
   },
   "priceSources": {
-    "https://developers.openai.com/api/docs/pricing": "371ae71c38aaca51009237e3e6d1f8235e114c52a36f6c3fcda563abd824938c",
-    "https://platform.claude.com/docs/en/about-claude/pricing": "38596402d005591f7918c0c7dd608b37477ef71afeb49df5ba4d8df62abc643c",
-    "https://ai.google.dev/gemini-api/docs/pricing": "2e15d8720e341566fd1a42b7179b59446a39123fe99d50bd21a4dbfae60776e2",
-    "https://api-docs.deepseek.com/quick_start/pricing": "ea4b9de02200e9bc2f5ec9a9aca27ae17df3488180eabc421e2889d965cf5dda",
-    "https://help.aliyun.com/zh/model-studio/model-pricing": "53a3212bf610b3da6b6171284ffa319c99ccabeb8f226d40d6ab7cb5c37d2d5b"
+    "https://developers.openai.com/api/docs/pricing": "6cf2e7341505ffaf144f79c1330dab5f9105eca27c05762707da0df82cc19adb",
+    "https://platform.claude.com/docs/en/about-claude/pricing": "7d032b86fb0ff3deb16cb2bdc2817eeffafdf38e5b7b3551528b545f61ed5dd7",
+    "https://ai.google.dev/gemini-api/docs/pricing": "ac18a4c28b41eb9f58d11916f61d856dee5e1412d11d7b214cf07a71c46665b6",
+    "https://api-docs.deepseek.com/quick_start/pricing": "c815141f38fb45b12df6a562f5c307cb7e49d36f96fc55104e8ca11383dfb604",
+    "https://help.aliyun.com/zh/model-studio/model-pricing": "08df6564a0ef1c7be68bbc2a98b5b8d1c28bb3321bfbeca176f4005428ec4bf6"
   },
   "codingPlanPageSources": {
-    "https://cursor.com/pricing": "46382ca1922e27fe7818c9c86b1a2569e55bd0107089cec5c178e3723a0ae952",
-    "https://claude.com/pricing": "f53628d7e7820fa2e49dff5df58a1911cd37a5b243438a85909ff9821dff148e",
-    "https://www.trae.ai/pricing": "f5f6213eb1085ba49a057b8a5f30228f50d450366e4ef89be39ac1e12fdeb928"
+    "https://cursor.com/pricing": "361b9bd50b1dac7391801bf31f311f43829b51ed5d638d9d0467573318ed6e36",
+    "https://claude.com/pricing": "7722dcb74c537b327db61414f2bd6104111dd1c4069d53b0c10e8ad2eb0b959c",
+    "https://www.trae.ai/pricing": "9bdf37d97d952638ce510ad3bc0f5a5b651e376fc4de3636df3592337351b198"
   },
   "codingPlanPriceSources": {
-    "https://cursor.com/pricing": "ad71e5ba60c2bf125f69e400944d5d9f345d9f01c2622a33368a50cb20a1febc",
-    "https://claude.com/pricing": "0937ae624647af765fe93b7cac0e733ec89c5443df6b30871348f660a43e0cc8",
-    "https://www.trae.ai/pricing": "dce31b5fbe13ec0911fc61f9ab59c13d812119ac755cfc721e9f874600646150"
+    "https://cursor.com/pricing": "f18d184d555dd615d313b382146492202bcb3a166be27f6c262c4922607689c7",
+    "https://claude.com/pricing": "b673d2d3ae048400b5d6f95904c1db3015875e9710fd0def4586700c1b03a630",
+    "https://www.trae.ai/pricing": "fb5027ead687c110e69d24ecef107815cca72d04e5770e270ad3087e6ef24ef4"
   },
   "sourceScope": "providers[].officialPricingUrl"
 }
